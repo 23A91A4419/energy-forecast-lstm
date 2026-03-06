@@ -25,8 +25,14 @@ Features include:
 * Global intensity
 * Sub metering values
 
-Dataset Source:
-https://archive.ics.uci.edu/ml/datasets/individual+household+electric+power+consumption
+Dataset
+
+The dataset used in this project is from the UCI Machine Learning Repository.
+
+Download it here:
+https://archive.ics.uci.edu/ml/datasets/Individual+household+electric+power+consumption
+
+After downloading, place the file in the project root directory.
 
 ---
 
@@ -168,7 +174,7 @@ energy-forecasting/
 Clone the repository:
 
 ```
-git clone https://github.com/your-username/energy-forecasting.git
+git clone https://github.com/23A91A4419/energy-forecasting.git
 ```
 
 Move into the project directory:
