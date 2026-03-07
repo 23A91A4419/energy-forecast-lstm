@@ -174,7 +174,7 @@ energy-forecasting/
 Clone the repository:
 
 ```
-git clone https://github.com/23A91A4419/energy-forecasting.git
+git clone [https://github.com/23A91A4419/energy-forecast-lstm]
 ```
 
 Move into the project directory:
